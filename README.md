@@ -1,3 +1,13 @@
+> <mark>### 📌 In this fork (`main`)</mark>
+>
+> **Useful for:** running the UPRIGHT manipulation MPC on a **Franka Panda** — full demo, MPC simulation and controller config for the Panda.
+>
+> **Problems solved:**
+> - Complete **Panda setup**: meshes, sphere approximation of the robot and of the obstacles, controller/robot configs, and ROS/simulation integration (merged `panda` work).
+> - **Dynamic/projectile obstacles** handled with slack terms, and obstacle positions integrated over the whole horizon (including the stationary case).
+> - **Orientation tracking** of the end effector and a “reach the target” controller behaviour.
+> - Usability fixes: non-blocking plotting figures, optional simulation GUI in the launch file, default control horizon.
+
 <p align="center">
 <img src="https://static.adamheins.com//upright/logo.svg" alt="Robot waiter." width="15%"/>
 </p>
